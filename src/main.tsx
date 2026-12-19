@@ -15,6 +15,8 @@ import { questions } from './data/questions'
 import { media } from './data/media'
 import './style.css'
 
+const siteTitle = document.title
+
 function Footer({ result }: { result:boolean }) {
   const player = usePlayer()
   const answers = useQuiz(state=>state.answers)
@@ -52,7 +54,7 @@ function App() {
     window.scrollTo(0,0)
     setPanel(null)
     player.stop()
-    document.title = (pathname==='/test'?'正在答题 · ':pathname==='/result'?'我的结果 · ':'')+'CMTI 古典音乐人格测试'
+    document.title = (pathname==='/test'?'正在答题 · ':pathname==='/result'?'我的结果 · ':'')+siteTitle
   }, [pathname])
   function show(panel: Panel) {
     player.stop()

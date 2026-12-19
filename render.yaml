@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: cmpi-livreee
+    name: cmti-personality-test
     runtime: static
     branch: main
     autoDeployTrigger: commit
