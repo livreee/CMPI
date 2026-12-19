@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: cmti-personality-test
+    name: "CMTI-personality test"
     runtime: static
     branch: main
     autoDeployTrigger: commit
