@@ -95,7 +95,7 @@ export function Player({ composer }: { composer: Profile }) {
       {format(duration)}
     </div>}
     <div className="source-row">
-      <span role="status">{state === 'failed' ? '试听暂时不可用，请重试或打开原曲' : '代表作试听'}</span>
+      <span role="status">{state === 'failed' ? '没放出来，重试或点右边听' : '试听一下（约 30 秒）'}</span>
       <a target="_blank" rel="noreferrer" href={data.trackUrl}>Apple Music <ArrowUpRight size={13}/></a>
     </div>
   </div>

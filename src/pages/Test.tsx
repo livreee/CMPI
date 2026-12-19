@@ -33,7 +33,7 @@ export function Test() {
 
   if (loading) return <main className="loading" role="status">
     <Disc3 size={78} strokeWidth={1.1} className="animate-spin"/>
-    <h1>正在为你挑选唱片…</h1>
+    <h1>稍等（作曲家正在抢答）</h1>
   </main>
 
   return <main className="quiz">

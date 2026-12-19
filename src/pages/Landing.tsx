@@ -18,9 +18,9 @@ export function Landing() {
           {done ? '查看结果' : answers.length ? '继续测试' : '开始测试'}
           <svg aria-hidden="true" width="40" height="16" viewBox="0 0 40 16" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M0 8H38M29 1Q32 6 38 8 32 10 29 15"/></svg>
         </Link>
-        {answers.length ? <button onClick={reset} className="reset-link">清除进度，重新开始</button> :
+        {answers.length ? <button onClick={reset} className="reset-link">清掉进度，重来一遍</button> :
           <div className="meta flex justify-center items-center">
-            <span><ListMusic size={17}/>12 道情境题</span><i/><span><Clock3 size={15}/>约 3 分钟</span>
+            <span><ListMusic size={17}/>12 道题</span><i/><span><Clock3 size={15}/>3 分钟（大概）</span>
           </div>}
       </div>
     </motion.div>

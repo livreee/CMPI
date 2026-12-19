@@ -33,7 +33,7 @@ function Footer({ result }: { result:boolean }) {
     <div className="flourish" aria-hidden="true"><i/><Spark/><i/></div>
     <div className="sound">
       {(current==='failed'||hint||active) && <div className="sound-hint" role="status">
-        {current==='failed' ? '暂时无法试听，请重试或打开原曲' : composer ? '建议边读边听 · '+composer.work : '贝多芬 · 第五交响曲，第一乐章'}
+        {current==='failed' ? '暂时无法试听，请重试或打开原曲' : composer ? '边听边看吧 · '+composer.work : '贝多芬 · 第五交响曲，第一乐章'}
         <a href={media[id].trackUrl} target="_blank" rel="noreferrer">Apple Music <ArrowUpRight size={13}/></a>
       </div>}
       <button aria-label={active ? '暂停音乐':'试听音乐'} aria-pressed={active} title={active ? '暂停音乐' : '试听音乐'}
